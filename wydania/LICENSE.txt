@@ -1,0 +1,29 @@
+KERN3D: WARUNKI UŻYWANIA
+
+Copyright (c) 2026 autor programu Kern3D. Wszelkie prawa zastrzeżone, z wyjątkiem uprawnień podanych niżej.
+
+1. Program można bezpłatnie pobrać, zainstalować i używać na dowolnej liczbie komputerów, prywatnie i w pracy.
+2. Projekty, modele, rysunki i wydruki wykonane w programie należą do ich autora. Można je udostępniać i sprzedawać.
+3. Instalator można przekazywać innym bezpłatnie i bez zmian, razem z tą licencją.
+4. Bez zgody autora nie wolno sprzedawać programu ani rozpowszechniać jego zmienionych wersji.
+5. Program zawiera biblioteki innych autorów na ich własnych licencjach (folder „licencje”). Punkty 3 i 4 nie
+   ograniczają praw, które dają te licencje. Biblioteki na licencji LGPL można podmienić na własne wersje. W tym celu
+   wolno zmieniać program na własny użytek i badać jego działanie, także przez inżynierię wsteczną potrzebną do
+   usuwania błędów po takiej zmianie.
+6. Program jest dostarczany w obecnym stanie, bez gwarancji. W zakresie dozwolonym przez prawo autor nie odpowiada za
+   szkody wynikłe z jego używania. Wymiary, pasowania i wytrzymałość części trzeba sprawdzić przed użyciem.
+
+
+KERN3D: TERMS OF USE (translation; the Polish text prevails)
+
+Copyright (c) 2026 the author of Kern3D. All rights reserved except as granted below.
+
+1. You may download, install and use the program free of charge on any number of computers, privately and at work.
+2. Projects, models, drawings and prints made with the program belong to their author and may be shared and sold.
+3. You may pass the installer on to others free of charge and unchanged, together with this licence.
+4. Without the author's consent you may not sell the program or distribute modified versions of it.
+5. The program contains libraries by other authors under their own licences (folder "licencje"). Points 3 and 4 do not
+   limit the rights those licences give. LGPL libraries may be replaced with your own versions. For that purpose you may
+   modify the program for your own use and reverse engineer it as needed to debug such modifications.
+6. The program is provided "as is", without warranty. To the extent permitted by law, the author is not liable for
+   damage resulting from its use. Check the dimensions, fits and strength of parts before using them.

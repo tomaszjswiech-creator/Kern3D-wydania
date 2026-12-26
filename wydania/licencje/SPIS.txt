@@ -1,0 +1,11 @@
+﻿Kern3D korzysta z bibliotek innych autorów. Pełne teksty licencji są w tym folderze.
+
+replicad 1.2.2 (MIT)
+replicad-opencascadejs 1.2.1 (LGPL 2.1) - jądro geometrii OpenCascade: https://github.com/sgenoud/replicad
+planegcs 1.3.0 (LGPL 2.0 lub nowsza) - solver szkiców z FreeCAD: https://github.com/Salusoft89/planegcs
+three.js 0.188.0 (MIT)
+opentype.js 2.0.0 (MIT)
+Czcionki DejaVu 2.37 (własna, wolna licencja)
+Tauri 2 i jego wtyczki (MIT / Apache 2.0): https://github.com/tauri-apps/tauri
+
+Biblioteki na licencji LGPL są osobnymi plikami .wasm strony programu. W programie zainstalowanym strona jest wbudowana, ale gdy obok Kern3D.exe leży folder „program” ze stroną, program używa plików z niego, więc można je podmienić na własne wersje.
